@@ -1,0 +1,6 @@
+{
+  "blockedHint": "取消工作表群組後才能使用",
+  "blockedReason": "工作表成組時無法使用。請先取消工作表群組（以滑鼠右鍵按一下工作表索引標籤）",
+  "fillAcross": "填滿至同組工作表",
+  "groupedEdit": "{op, select, insertRows {插入列（成組工作表）} insertCols {插入欄（成組工作表）} deleteRows {刪除列（成組工作表）} deleteCols {刪除欄（成組工作表）} deleteLines {刪除（成組工作表）} insertCells {插入儲存格（成組工作表）} deleteCells {刪除儲存格（成組工作表）} setColWidth {調整欄寬（成組工作表）} setRowHeight {調整列高（成組工作表）} setDefaultLineSize {調整大小（成組工作表）} mergeCells {合併儲存格（成組工作表）} unmergeCells {取消合併儲存格（成組工作表）} setHidden {隱藏（成組工作表）} groupLines {群組（成組工作表）} ungroupLines {取消群組（成組工作表）} applyStyle {格式化（成組工作表）} applyBorders {框線（成組工作表）} toggleStyle {格式化（成組工作表）} clearRange {清除（成組工作表）} removeLink {移除超連結（成組工作表）} setInput {編輯儲存格（成組工作表）} pasteCells {貼上（成組工作表）} pasteValues {貼上（成組工作表）} pasteLiteralValues {貼上（成組工作表）} pasteStyles {貼上格式（成組工作表）} pasteOperation {貼上（成組工作表）} pasteEntries {貼上（成組工作表）} fill {填滿（成組工作表）} fillInput {填滿（成組工作表）} fillDirection {填滿（成組工作表）} fillSeries {填滿數列（成組工作表）} formulasToValues {將公式轉換為值（成組工作表）} transformText {變更文字（成組工作表）} other {編輯（成組工作表）}}"
+}

@@ -1,0 +1,9 @@
+{
+  "clearFilter": "清除篩選",
+  "couldNotFilter": "時間軸無法篩選樞紐分析表。",
+  "noDates": "沒有日期",
+  "periods": "期間",
+  "timeLevel": "時間層級",
+  "timeline": "時間軸",
+  "unavailable": "此時間軸篩選的樞紐分析表或日期欄位無法使用。"
+}

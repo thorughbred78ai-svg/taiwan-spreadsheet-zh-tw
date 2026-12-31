@@ -1,0 +1,13 @@
+{
+  "blank": "（空白）",
+  "cacheUnavailable": "連結的樞紐分析快取無法使用。",
+  "clearFilter": "清除篩選",
+  "columnUnavailable": "連結的表格欄無法使用。",
+  "couldNotUpdate": "無法更新交叉分析篩選器。",
+  "filterValues": "篩選值",
+  "itemOf": "第 {n} 項，共 {total} 項",
+  "itemOfNoData": "第 {n} 項，共 {total} 項。在其他篩選條件下沒有符合的資料",
+  "multiSelect": "多重選取",
+  "noItems": "沒有項目",
+  "slicer": "交叉分析篩選器"
+}

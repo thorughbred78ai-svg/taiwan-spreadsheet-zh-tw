@@ -1,0 +1,16 @@
+{
+  "range.noData": "範圍需要標題列與至少一列資料",
+  "range.none": "選擇要摘要的資料",
+  "range.tooManyRows": "該範圍有 {rows, number} 列資料；樞紐分析表最多摘要 {max, number} 列",
+  "range.twoColumns": "範圍至少需要兩欄",
+  "refresh.changed": "此工作表上的樞紐分析表自建立後已被清除或變更，因此未重新整理",
+  "refresh.fieldGone": "欄位「{field}」已不在樞紐分析表的來源中",
+  "refresh.noRows": "列欄位沒有可用來分組的值",
+  "refresh.none": "此工作表沒有可重新整理的樞紐分析表",
+  "refresh.overwrite": "重新整理後的樞紐分析表會覆蓋其旁邊含有資料的儲存格",
+  "refresh.protected": "此工作表已受保護。請取消保護以重新整理樞紐分析表",
+  "refresh.sourceGone": "樞紐分析表的來源資料已消失",
+  "refresh.tableGone": "樞紐分析表已不在此工作表上",
+  "tooManyColumns": "此樞紐分析需要 {cols} 欄；工作表支援 {max} 欄。請選擇類別較少的欄欄位，或選擇「無」。",
+  "tooManyRows": "此樞紐分析需要 {rows} 列；工作表支援 {max} 列。請選擇類別較少的列欄位，或較小的來源範圍。"
+}

@@ -1,0 +1,9 @@
+{
+  "duplicateSheetName": "有兩個工作表名為「{name}」；檔案可能已損毀",
+  "passwordProtected": "此活頁簿受密碼保護。請在設定密碼的程式中移除密碼，然後在此開啟檔案",
+  "sheetUnreadable": "無法讀取工作表「{name}」；檔案可能已損毀",
+  "tooManyCells": "此檔案太大，無法在此開啟：它包含的儲存格超過工作表可容納的數量",
+  "unpacksTo": "此檔案太大，無法在此開啟：其組件解壓縮後為 {size} MB",
+  "unpacksToMoreThan": "此檔案太大，無法在此開啟：其組件解壓縮後超過 {size} MB",
+  "unreadable": "無法讀取此檔案。它可能已損毀或不完整，或不是試算表"
+}

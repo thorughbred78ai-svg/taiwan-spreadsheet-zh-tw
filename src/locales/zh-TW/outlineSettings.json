@@ -1,0 +1,12 @@
+{
+  "applyStyles": "套用樣式",
+  "autoStyles": "自動樣式",
+  "autoStylesHint": "建立大綱時，將摘要列與摘要欄設為粗體。",
+  "below": "明細下方為摘要列",
+  "belowHint": "總計位於其加總列之後；關閉時，總計位於其上方。",
+  "create": "建立",
+  "direction": "方向",
+  "right": "明細右方為摘要欄",
+  "rightHint": "總計位於其加總欄之後；關閉時，總計位於其前方。",
+  "title": "大綱設定"
+}

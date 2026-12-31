@@ -1,0 +1,23 @@
+{
+  "choosePlace": "選擇要放置圖表的位置：",
+  "moveChartTitle": "移動圖表",
+  "newSheet": "新工作表：",
+  "newSheetName": "新工作表名稱",
+  "objectIn": "物件位於",
+  "objectInField": "物件位於：",
+  "ownReferences": "此圖表的數列有其專屬參照。請使用「選取資料」變更這些參照",
+  "selectDataFirst": "請先選取要繪製圖表的資料",
+  "selectSameRows": "請選取相同列（或相同欄）上的範圍，以一起繪製圖表",
+  "tooLarge": "該範圍太大，無法繪製圖表",
+  "undo.addElement": "新增圖表元素",
+  "undo.changeColors": "變更色彩",
+  "undo.changeType": "變更圖表類型",
+  "undo.chartStyle": "圖表樣式",
+  "undo.format": "格式化圖表",
+  "undo.insertChartSheet": "插入圖表工作表",
+  "undo.moveChart": "移動圖表",
+  "undo.quickLayout": "快速版面配置",
+  "undo.resetStyle": "重設為符合樣式",
+  "undo.size": "調整圖表大小",
+  "undo.switchRowColumn": "切換列／欄"
+}

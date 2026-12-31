@@ -1,0 +1,5 @@
+{
+  "menu": "選單",
+  "noMatches": "找不到符合的項目",
+  "results": "{count, plural, other {{count} 個結果}}"
+}

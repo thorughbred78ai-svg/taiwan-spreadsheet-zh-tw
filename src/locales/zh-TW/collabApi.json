@@ -1,0 +1,12 @@
+{
+  "accountChanged": "你的 Puter 帳戶已變更。請再試一次。",
+  "bundleInvalid": "共同作業伺服器套件無效。",
+  "bundleNotLoaded": "無法載入共同作業伺服器套件。",
+  "couldNotSync": "無法同步此活頁簿。",
+  "needsPuter": "共同編輯需要 Puter。請從 Puter 開啟試算表，或檢查你的連線，然後再試一次。",
+  "noAnswer": "共用活頁簿沒有回應。請稍後再試。",
+  "preparingServer": "正在準備共同作業伺服器…",
+  "startingServer": "正在啟動共同作業伺服器…",
+  "stillStarting": "共同作業伺服器仍在啟動中。請稍後再試。",
+  "unreachable": "無法連線到共用活頁簿。請檢查你的連線；你的變更會保留，並在連線恢復時傳送。"
+}

@@ -1,0 +1,5 @@
+{
+  "countBy": "{value} 的計數（依 {category}）",
+  "sumBy": "{value} 的加總（依 {category}）",
+  "sumByTwo": "{value} 的加總（依 {rows} 和 {cols}）"
+}

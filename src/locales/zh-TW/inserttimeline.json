@@ -1,0 +1,17 @@
+{
+  "caption": "標題",
+  "choose": "選擇樞紐分析表 {name} 的日期欄位，以使用時間軸篩選。",
+  "couldNotInsert": "無法插入時間軸。",
+  "dateFields": "日期欄位",
+  "filters": "依 {field} 篩選樞紐分析表 {name}。",
+  "inserted": "已插入時間軸。按一下某個期間，或拖曳跨越多個期間，以篩選樞紐分析表",
+  "noDates": "樞紐分析表 {name} 沒有可用來建立時間軸的日期欄位",
+  "settingsTitle": "時間軸設定",
+  "show.header": "標題",
+  "show.lockPosition": "鎖定位置",
+  "show.print": "列印時間軸",
+  "show.scrollbar": "捲軸",
+  "show.selectionLabel": "選取範圍標籤",
+  "show.timeLevel": "時間層級",
+  "title": "插入時間軸"
+}

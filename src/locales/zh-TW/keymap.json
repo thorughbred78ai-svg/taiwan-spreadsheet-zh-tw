@@ -1,0 +1,18 @@
+{
+  "keptBy.browserCloseTab": "該組合鍵由瀏覽器保留（關閉索引標籤）",
+  "keptBy.browserCloseWindow": "該組合鍵由瀏覽器保留（關閉視窗）",
+  "keptBy.browserNewTab": "該組合鍵由瀏覽器保留（新增索引標籤）",
+  "keptBy.browserNewWindow": "該組合鍵由瀏覽器保留（新增視窗）",
+  "keptBy.browserPrivateWindow": "該組合鍵由瀏覽器保留（私密視窗）",
+  "keptBy.browserQuit": "該組合鍵由瀏覽器保留（結束）",
+  "keptBy.browserReload": "該組合鍵由瀏覽器保留（重新載入）",
+  "keptBy.browserReopenTab": "該組合鍵由瀏覽器保留（重新開啟索引標籤）",
+  "keptBy.copy": "該組合鍵由「複製」保留",
+  "keptBy.cut": "該組合鍵由「剪下」保留",
+  "keptBy.paste": "該組合鍵由「貼上」保留",
+  "keptBy.systemCloseWindow": "該組合鍵由系統保留（關閉視窗）",
+  "keptBy.systemSwitchApps": "該組合鍵由系統保留（切換應用程式）",
+  "movesFocus": "{key} 會移動焦點並關閉對話方塊，因此不能作為快速鍵",
+  "needsModifier": "請將 Ctrl、⌘、Alt 或 Option 與該按鍵一起使用，或使用功能鍵（F1 到 F12），這樣在儲存格中輸入才能繼續運作",
+  "pressCombination": "按下一組組合鍵"
+}

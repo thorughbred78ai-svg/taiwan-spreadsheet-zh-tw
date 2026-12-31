@@ -1,0 +1,14 @@
+{
+  "assign": "指派討論串",
+  "delete": "刪除註解",
+  "deleteReply": "刪除回覆",
+  "deleteThread": "刪除討論串",
+  "edit": "編輯註解",
+  "move": "移動註解",
+  "new": "新增註解",
+  "paste": "貼上",
+  "reopen": "重新開啟討論串",
+  "reply": "回覆註解",
+  "resolve": "解決討論串",
+  "unassign": "取消指派討論串"
+}

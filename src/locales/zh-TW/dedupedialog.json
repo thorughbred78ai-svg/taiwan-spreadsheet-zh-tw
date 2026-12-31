@@ -1,0 +1,13 @@
+{
+  "cant": "無法從 {range} 移除重複項目",
+  "column": "欄 {column}",
+  "columnHead": "{column} · {head}",
+  "columns": "要比較的欄",
+  "intro": "移除 {range} 中與前面列重複的資料列；每組重複資料只保留第一列。",
+  "noColumns": "請至少選擇一個要比較的欄",
+  "none": "找不到重複的資料列",
+  "protected": "此工作表受到保護。請先取消工作表保護，再移除重複項目。",
+  "removed": "{count, plural, other {已移除 {count} 個重複資料列}}",
+  "selectAll": "全選",
+  "title": "移除重複項目"
+}

@@ -1,0 +1,15 @@
+{
+  "automatic": "自動",
+  "chartType": "圖表類型",
+  "create": "建立",
+  "dataColumn": "資料欄",
+  "dataRange": "資料範圍",
+  "dataRow": "資料列",
+  "locationRange": "目的地範圍",
+  "note": "為每個資料列或資料欄選擇一個目的地儲存格。儲存格值會保留在原位。你可以在「格式 → 走勢圖設定」中變更色彩與座標軸。",
+  "perRowOrColumn": "每個走勢圖對應",
+  "title": "建立走勢圖",
+  "typeColumn": "直條圖",
+  "typeLine": "折線圖",
+  "typeWinLoss": "輸贏分析"
+}

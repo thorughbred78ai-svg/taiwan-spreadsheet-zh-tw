@@ -1,0 +1,23 @@
+{
+  "add": "新增至快速存取工具列",
+  "collapseRibbon": "摺疊功能區",
+  "customize": "自訂快速存取工具列",
+  "customizeMore": "自訂快速存取工具列…",
+  "customizeRibbon": "自訂功能區…",
+  "expandRibbon": "展開功能區",
+  "filter": "篩選",
+  "find": "尋找",
+  "insertChart": "插入圖表",
+  "moreCommands": "其他命令…",
+  "newSpreadsheet": "新增試算表",
+  "print": "列印",
+  "remove": "從快速存取工具列移除",
+  "showAbove": "顯示於功能區上方",
+  "showBelow": "顯示於功能區下方",
+  "showLabels": "顯示命令標籤",
+  "sortAscending": "遞增排序",
+  "sortDescending": "遞減排序",
+  "spelling": "拼字檢查",
+  "toolbar": "快速存取工具列",
+  "withShortcut": "{label}（{keys}）"
+}

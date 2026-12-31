@@ -1,0 +1,12 @@
+{
+  "clearUndo": "清除篩選",
+  "copyToColumns": "複製到範圍必須指出清單的欄，或為單一儲存格",
+  "copyToSmall": "複製到範圍太小，無法容納符合的記錄",
+  "criteriaTooShort": "準則範圍需要標題列與至少一列條件",
+  "listTooShort": "清單範圍需要標題列與至少一筆記錄",
+  "overlapsCriteria": "複製到範圍與準則範圍重疊。請選擇其外的位置",
+  "overlapsList": "複製到範圍與清單範圍重疊。請選擇清單外的位置",
+  "protected": "複製到範圍受到保護。請選擇其他位置，或先取消保護",
+  "undo": "進階篩選",
+  "unknownHeader": "準則標題「{header}」未指出清單的任何欄"
+}

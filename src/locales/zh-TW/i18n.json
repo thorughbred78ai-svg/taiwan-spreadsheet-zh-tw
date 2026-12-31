@@ -1,0 +1,9 @@
+{
+  "displayLanguage": "顯示語言",
+  "displayLanguageHint": "功能表、對話方塊與訊息的語言。試算表內容、工作表名稱與函數名稱維持不變。",
+  "group": "語言",
+  "matchBrowser": "與瀏覽器相同（{language}）",
+  "nextTime": "新語言會在下次開啟試算表時顯示。",
+  "pseudo": "虛擬地區設定（用於測試）",
+  "relaunching": "正在切換語言…"
+}

@@ -1,0 +1,22 @@
+{
+  "applyEdit": "套用編輯",
+  "applyEditTitle": "套用編輯並保留選取範圍",
+  "cancelEdit": "取消編輯",
+  "cancelEditTitle": "取消編輯（Esc）",
+  "cellReference": "儲存格參照",
+  "collapse": "收合資料編輯列",
+  "expand": "展開資料編輯列",
+  "formulaBar": "資料編輯列",
+  "formulaOrValue": "公式或值",
+  "goToCell": "移至儲存格或範圍",
+  "insertFunction": "插入函數",
+  "linkedPicture": "連結圖片",
+  "manageNamedRanges": "管理命名範圍…",
+  "nameDefined": "已定義命名範圍 {name}",
+  "namedRanges": "命名範圍",
+  "noNamedRanges": "尚無命名範圍。在方塊中輸入名稱，即可命名選取範圍。",
+  "notFound": "找不到 {name}",
+  "pendingEdit": "待套用的編輯",
+  "selectOneRange": "請選取一個範圍來命名",
+  "tables": "表格"
+}

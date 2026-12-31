@@ -1,0 +1,16 @@
+{
+  "enterCells": "輸入變數儲存格，例如 B1:B3",
+  "enterName": "輸入分析藍本的名稱",
+  "nameTaken": "已有同名的分析藍本",
+  "nameTooLong": "分析藍本名稱最多可有 255 個字元",
+  "noNewSheet": "活頁簿無法新增工作表",
+  "none": "此工作表上沒有分析藍本",
+  "protected": "此分析藍本已受保護：請取消保護工作表以變更它",
+  "tooManyCells": "分析藍本最多可變更 {max} 個儲存格",
+  "undo.add": "新增分析藍本",
+  "undo.delete": "刪除分析藍本",
+  "undo.edit": "編輯分析藍本",
+  "undo.merge": "合併分析藍本",
+  "undo.show": "顯示分析藍本 {name}",
+  "undo.summary": "分析藍本摘要"
+}

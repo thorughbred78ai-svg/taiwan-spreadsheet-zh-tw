@@ -1,0 +1,9 @@
+{
+  "all": "所有圖表",
+  "changeTitle": "變更圖表類型",
+  "chartTypes": "圖表類型",
+  "families": "圖表類別",
+  "insertTitle": "插入圖表",
+  "recommended": "建議圖表",
+  "subtypesOf": "{family} 子類型"
+}

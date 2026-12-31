@@ -1,0 +1,9 @@
+{
+  "enterRange": "輸入儲存格範圍，例如 =Sheet1!$D$2:$D$10，或輸入數字",
+  "oneRowOrColumn": "誤差量必須為一列或一欄",
+  "typeCustom": "自訂（來自儲存格）",
+  "typeFixed": "固定值",
+  "typePercentage": "百分比",
+  "typeStdDev": "標準差",
+  "typeStdErr": "標準誤差"
+}

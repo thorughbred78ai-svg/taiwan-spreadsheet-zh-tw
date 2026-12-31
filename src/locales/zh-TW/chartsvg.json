@@ -1,0 +1,17 @@
+{
+  "andMore": "…以及另外 {count} 個",
+  "bubbleTip": "{point}，大小 {size}",
+  "bubbleTipBlank": "{point}，大小空白",
+  "chartLabel": "{type} 圖表",
+  "dataTable": "圖表資料",
+  "histogramCount": "計數",
+  "noNonzero": "沒有非零數字可繪製圖表",
+  "noNumbers": "沒有數字可繪製圖表",
+  "other": "其他",
+  "otherSlices": "其他（{count} 個扇形）",
+  "otherSlicesValue": "其他（{count} 個扇形）：{value}",
+  "radarChart": "雷達圖",
+  "waterfallDecrease": "減少",
+  "waterfallIncrease": "增加",
+  "waterfallTotal": "總計"
+}

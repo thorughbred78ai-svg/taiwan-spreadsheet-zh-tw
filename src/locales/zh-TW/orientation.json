@@ -1,0 +1,5 @@
+{
+  "degrees": "{value} 度",
+  "hint": "按一下或拖曳即可旋轉。方向鍵每次變更 1 度；Page Up 和 Page Down 每次變更 15 度。",
+  "label": "文字方向"
+}

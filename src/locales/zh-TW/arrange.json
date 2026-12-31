@@ -1,0 +1,13 @@
+{
+  "name.chart": "圖表 {n}",
+  "name.equation": "方程式 {n}",
+  "name.group": "群組 {n}",
+  "name.picture": "圖片 {n}",
+  "name.scrollBar": "捲軸 {n}",
+  "name.shape": "圖案 {n}",
+  "name.slicer": "交叉分析篩選器 {n}",
+  "name.smartArt": "SmartArt {n}",
+  "name.textBox": "文字方塊 {n}",
+  "name.timeline": "時間表 {n}",
+  "name.wordArt": "WordArt {n}"
+}

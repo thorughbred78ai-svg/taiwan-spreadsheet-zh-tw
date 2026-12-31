@@ -1,0 +1,9 @@
+{
+  "chooseValue": "選擇值",
+  "next": "下一組選項",
+  "noMatches": "沒有符合的選項",
+  "previous": "上一組選項",
+  "range": "第 {from}–{to} 個，共 {count} 個選項",
+  "searchLabel": "搜尋清單選項",
+  "searchPlaceholder": "搜尋選項"
+}

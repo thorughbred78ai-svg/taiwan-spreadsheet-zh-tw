@@ -1,0 +1,7 @@
+{
+  "column": "欄 {col}",
+  "listGone": "清單已不存在",
+  "rowNotEmpty": "清單下方的列不是空白，因此清單無法擴展到該列",
+  "undo.edit": "編輯記錄",
+  "undo.new": "新增記錄"
+}

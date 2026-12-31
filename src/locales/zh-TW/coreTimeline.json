@@ -1,0 +1,16 @@
+{
+  "allPeriods": "所有期間",
+  "errors.noDateField": "請選擇樞紐分析表的日期欄位。",
+  "errors.notWorksheet": "樞紐分析表不在工作表中。",
+  "errors.protected": "請先取消工作表保護，再插入時間表。",
+  "errors.sourceGone": "此時間表篩選的樞紐分析表或日期欄位已不存在。",
+  "level.days": "日",
+  "level.months": "月",
+  "level.quarters": "季",
+  "level.years": "年",
+  "quarter": "{year} 年第 {q} 季",
+  "quarterRange": "{year} 年第 {from} 至第 {to} 季",
+  "quarterTile": "第 {q} 季",
+  "range": "{from} 至 {to}",
+  "rangeInYear": "{year} 年 {from} 至 {to}"
+}

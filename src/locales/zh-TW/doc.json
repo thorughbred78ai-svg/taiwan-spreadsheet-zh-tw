@@ -1,0 +1,19 @@
+{
+  "copyFailed": "無法儲存複本",
+  "draftGone": "該未儲存的試算表已無法使用",
+  "draftUnreadable": "無法讀取未儲存的試算表",
+  "enterName": "輸入名稱",
+  "nameTaken": "已有同名檔案",
+  "ownerRenames": "此共用活頁簿是其擁有者的檔案：只有擁有者可以重新命名",
+  "renameFailed": "無法重新命名檔案",
+  "restoreChanged": "準備還原時，試算表已變更。你的編輯內容仍完整保留；請再試一次還原。",
+  "saveFailed": "無法儲存",
+  "sharedFile": "此試算表已共用以便共同編輯，但無法連上共用活頁簿：它會寫入此檔案，並覆寫在此儲存的變更。請在連線恢復後重新開啟試算表，或使用「檔案 > 另存複本」保留你的變更",
+  "signInToSave": "登入 Puter 以儲存此試算表",
+  "status.changedElsewhere": "此檔案已在其他地方變更",
+  "status.movedOrDeleted": "此檔案已被移動或刪除",
+  "status.notChecked": "無法檢查此檔案是否已在其他地方變更",
+  "untitled": "未命名的試算表",
+  "viewOnly": "你可以檢視此試算表，但無法變更它。請使用「檔案 > 另存複本」保留你的變更",
+  "waitingToSend": "你的變更正等待傳送。在連線恢復前，它們會保留在此裝置上。"
+}

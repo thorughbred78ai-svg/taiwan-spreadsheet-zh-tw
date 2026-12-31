@@ -1,0 +1,13 @@
+{
+  "errors.cannotForecast": "無法預測這些值：時間軸需要固定步階",
+  "errors.constantStep": "時間軸的各點之間需要固定步階",
+  "errors.endAfterStart": "預測必須在開始之後結束",
+  "errors.endPastLast": "預測結束時間必須至少超出最後一點一個步階",
+  "errors.noNewSheet": "活頁簿無法新增工作表",
+  "errors.selectColumns": "選取時間軸欄與其旁邊的值欄",
+  "errors.startAfterHistory": "預測必須在至少三個歷史點之後開始",
+  "errors.threePoints": "預測的時間軸至少需要三個點",
+  "errors.timelineDates": "時間軸必須包含日期或數字",
+  "errors.valuesNumbers": "值必須包含數字",
+  "undo.create": "建立預測工作表"
+}

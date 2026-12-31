@@ -1,0 +1,20 @@
+{
+  "completion.global": "全域",
+  "completion.inThisScript": "在此指令碼中",
+  "completion.keyword": "關鍵字",
+  "completion.workbook": "傳入 main 函數的活頁簿",
+  "completions": "完成建議",
+  "description": "Tab 會縮排；按 Escape，再按 Tab，即可移出編輯器。",
+  "find.close": "關閉尋找",
+  "find.count": "第 {current} 個，共 {total} 個",
+  "find.label": "在指令碼中尋找",
+  "find.matchCase": "區分大小寫",
+  "find.next": "下一個相符項目",
+  "find.noResults": "沒有結果",
+  "find.placeholder": "尋找",
+  "find.previous": "上一個相符項目",
+  "find.replaceAll": "全部",
+  "find.replaceWith": "取代為",
+  "find.replaced": "已取代 {count} 個",
+  "scriptCode": "指令碼程式碼"
+}

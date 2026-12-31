@@ -1,0 +1,22 @@
+{
+  "added": "已在 {sheet} 新增樞紐分析表",
+  "agg.average": "平均值",
+  "agg.count": "計數",
+  "agg.max": "最大值",
+  "agg.min": "最小值",
+  "agg.sum": "加總",
+  "columns": "欄",
+  "dataRange": "資料範圍（第一列包含欄位名稱）",
+  "errors.filterField": "篩選欄位必須是列與欄以外的欄位",
+  "errors.sameField": "列與欄必須是不同欄位",
+  "filterBy": "篩選依據",
+  "insert": "插入至新工作表",
+  "rows": "列",
+  "sameSheet": "來源必須位於此工作表",
+  "showing": "顯示",
+  "sourceRange": "來源範圍",
+  "summarizeBy": "彙總依據",
+  "summary": "{shape, select, grid {{rows, plural, other {{rows} 列}} × {cols, plural, other {{cols} 欄}}} other {{rows, plural, other {{rows} 列}}}}，以{agg, select, sum {加總} count {計數} average {平均值} max {最大值} other {最小值}}彙總 {field}{filtered, select, yes {，並以 {filterField} 篩選（表格上方的下拉式清單可選擇值）} other {}}。表格會以跟隨你的資料的公式寫入新工作表。",
+  "title": "樞紐分析表",
+  "values": "值"
+}

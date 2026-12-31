@@ -1,0 +1,9 @@
+{
+  "exampleFormats": "格式範例",
+  "examples": "範例",
+  "formatCode": "格式代碼",
+  "hint": "區段順序為正數；負數；零；文字。數字使用 0、#、?；千分位使用逗號；百分比使用 %；科學記號使用 E+00；日期範例：d mmm yyyy；時間範例：h:mm AM/PM；文字請以引號括住。",
+  "preview": "{value} → {text}",
+  "title": "自訂數值格式",
+  "typeToPreview": "輸入格式代碼即可預覽"
+}

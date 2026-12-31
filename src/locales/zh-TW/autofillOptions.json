@@ -1,0 +1,15 @@
+{
+  "copy": "複製儲存格",
+  "days": "以天數填滿",
+  "flash": "快速填入",
+  "formats": "僅填滿格式設定",
+  "months": "以月填滿",
+  "series": "以數列方式填滿",
+  "undo.fill": "填滿",
+  "undo.fillGrouped": "填滿（群組工作表）",
+  "undo.series": "以數列方式填滿",
+  "undo.seriesGrouped": "以數列方式填滿（群組工作表）",
+  "values": "填滿但不含格式設定",
+  "weekdays": "以工作日填滿",
+  "years": "以年填滿"
+}

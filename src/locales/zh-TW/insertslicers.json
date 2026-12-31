@@ -1,0 +1,8 @@
+{
+  "choosePivot": "選擇樞紐分析表 {name} 要以交叉分析篩選器篩選的欄位。",
+  "chooseTable": "選擇表格 {name} 要以交叉分析篩選器篩選的欄位。",
+  "couldNotInsert": "無法插入交叉分析篩選器。",
+  "fields": "欄位",
+  "inserted": "{count, plural, other {已插入 {count} 個交叉分析篩選器。按一下項目以篩選；按住 {key} 並按一下可選擇多個}}",
+  "title": "插入交叉分析篩選器"
+}

@@ -1,0 +1,14 @@
+{
+  "hasSlicers": "此表格有交叉分析篩選器。隱藏標題列前，請先刪除它們。",
+  "headerProtected": "標題列受到保護。",
+  "needsData": "表格至少需要一列資料，才能隱藏其標題列。",
+  "needsHeader": "開啟「標題列」以使用篩選按鈕。",
+  "noRoom": "表格上方沒有放置標題列的空間。",
+  "rowAboveProtected": "表格上方的列受到保護。",
+  "selectTable": "請先選取表格。",
+  "undo.hide": "隱藏標題列",
+  "undo.hideButtons": "隱藏篩選按鈕",
+  "undo.show": "顯示標題列",
+  "undo.showButtons": "顯示篩選按鈕",
+  "unprotect": "取消保護工作表，以變更表格。"
+}

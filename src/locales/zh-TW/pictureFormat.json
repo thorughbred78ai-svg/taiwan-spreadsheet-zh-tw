@@ -1,0 +1,11 @@
+{
+  "cropAspect": "{ratio}（{kind, select, square {正方形} landscape {橫向} other {直向}}）",
+  "style.blackFrame": "黑色畫框",
+  "style.dropShadow": "投影",
+  "style.none": "無樣式",
+  "style.oval": "橢圓形",
+  "style.rounded": "圓角",
+  "style.roundedFrame": "圓角畫框",
+  "style.thinBorder": "細框線",
+  "style.whiteFrame": "白色畫框"
+}

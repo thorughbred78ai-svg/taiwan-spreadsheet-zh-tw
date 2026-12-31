@@ -1,0 +1,11 @@
+{
+  "decorativeHelp": "裝飾物件可增添視覺趣味，但不提供資訊（例如樣式化框線）。使用螢幕助讀程式的人會聽到這些物件為裝飾。",
+  "descriptionLabel": "替代文字描述",
+  "markDecorative": "標示為裝飾",
+  "placeholder": "描述此內容，讓看不見它的人了解",
+  "prompt": "你會如何向失明或低視力者描述此物件及其脈絡？",
+  "readFromText": "若留空，圖形會依其文字讀出。",
+  "title": "替代文字",
+  "undoEdit": "編輯替代文字",
+  "useDiagramText": "使用圖形的文字"
+}

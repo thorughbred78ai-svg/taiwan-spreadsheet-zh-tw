@@ -1,0 +1,15 @@
+{
+  "action": "動作",
+  "badCopyTo": "輸入要將記錄複製到的位置，例如 $J$1",
+  "badCriteria": "輸入準則範圍，例如 $F$1:$G$3",
+  "badList": "輸入此工作表上的清單範圍，例如 $A$1:$D$40",
+  "copied": "{count, plural, other {已複製 {count} 筆記錄}}",
+  "copy": "複製到其他位置",
+  "copyTo": "複製到：",
+  "criteriaRange": "準則範圍：",
+  "inPlace": "在原位置篩選清單",
+  "listRange": "清單範圍：",
+  "shown": "顯示 {total} 筆記錄中的 {shown} 筆",
+  "title": "進階篩選",
+  "unique": "不選重複的記錄"
+}

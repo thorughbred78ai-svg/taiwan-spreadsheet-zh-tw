@@ -1,0 +1,23 @@
+{
+  "allReferences": "所有參照",
+  "errors.addReference": "請至少新增一個要合併彙算的參照",
+  "errors.enterRange": "請輸入範圍，例如 Sheet1!A1:C10",
+  "errors.resultInside": "結果會寫入選取的儲存格，該儲存格位於 {ref} 內。請先選取參照範圍外的儲存格",
+  "fn.average": "平均值",
+  "fn.count": "計數",
+  "fn.countNums": "數字計數",
+  "fn.max": "最大值",
+  "fn.min": "最小值",
+  "fn.product": "乘積",
+  "fn.stdev": "標準差（StdDev）",
+  "fn.stdevp": "母體標準差（StdDevp）",
+  "fn.sum": "加總",
+  "fn.var": "變異數（Var）",
+  "fn.varp": "母體變異數（Varp）",
+  "function": "函數",
+  "leftColumn": "最左欄",
+  "reference": "參照",
+  "title": "合併彙算",
+  "topRow": "最上列",
+  "useLabelsIn": "使用標籤於"
+}

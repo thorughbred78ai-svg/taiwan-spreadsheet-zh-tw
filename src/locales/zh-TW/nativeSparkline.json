@@ -1,0 +1,5 @@
+{
+  "label": "{kind, select, winLoss {輸贏走勢圖，{count} 個值，最小值 {min}，最大值 {max}} column {直條圖走勢圖，{count} 個值，最小值 {min}，最大值 {max}} other {折線圖走勢圖，{count} 個值，最小值 {min}，最大值 {max}}}",
+  "labelEmpty": "{kind, select, winLoss {輸贏走勢圖，沒有數值} column {直條圖走勢圖，沒有數值} other {折線圖走勢圖，沒有數值}}",
+  "labelUnavailable": "{kind, select, winLoss {輸贏走勢圖，來源資料無法使用} column {直條圖走勢圖，來源資料無法使用} other {折線圖走勢圖，來源資料無法使用}}"
+}

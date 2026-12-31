@@ -1,0 +1,8 @@
+{
+  "columnInput": "欄輸入儲存格",
+  "columnInputLabel": "欄輸入儲存格：",
+  "invalidRef": "輸入儲存格參照無效",
+  "rowInput": "列輸入儲存格",
+  "rowInputLabel": "列輸入儲存格：",
+  "title": "資料表"
+}

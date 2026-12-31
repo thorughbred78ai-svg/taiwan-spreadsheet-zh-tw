@@ -1,0 +1,12 @@
+{
+  "menuLabel": "WordArt",
+  "style.accentOutline": "強調色加外框",
+  "style.deepShadow": "粗體加深陰影",
+  "style.glow": "發光的強調色",
+  "style.hollow": "空心強調色",
+  "style.inkShadow": "墨色加陰影",
+  "style.paperShadow": "強調色上的紙張，加陰影",
+  "style.plainAccent": "純強調色",
+  "style.softGlow": "文字加柔和光暈",
+  "styles": "WordArt 樣式"
+}

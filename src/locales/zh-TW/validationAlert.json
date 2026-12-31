@@ -1,0 +1,8 @@
+{
+  "checkTitle": "檢查此值",
+  "defaultMessage": "此值不符合儲存格的驗證規則。",
+  "editValue": "編輯值",
+  "invalidTitle": "無效的值",
+  "retry": "重試",
+  "useValue": "使用此值"
+}
