@@ -36,6 +36,6 @@
     "@formatjs/icu-messageformat-parser": "^3.5.22",
     "jsdom": "^27.0.0",
     "vite": "^8.2.0",
-    "vitest": "^4.1.10"
+    "vitest": "^4.1.12"
   }
 }
