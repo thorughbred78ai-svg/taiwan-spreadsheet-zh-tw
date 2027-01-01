@@ -29,7 +29,7 @@
   "dependencies": {
     "@noble/hashes": "^2.4.0",
     "@xmldom/xmldom": "0.9.12",
-    "intl-messageformat": "^12.1.4",
+    "intl-messageformat": "^13.0.0",
     "lucide": "^1.28.0"
   },
   "devDependencies": {
