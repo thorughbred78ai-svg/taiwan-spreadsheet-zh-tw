@@ -27,7 +27,7 @@
   },
   "homepage": "https://github.com/thorughbred78ai-svg/taiwan-spreadsheet-zh-tw#readme",
   "dependencies": {
-    "@noble/hashes": "^2.4.0",
+    "@noble/hashes": "^2.5.1",
     "@xmldom/xmldom": "0.9.12",
     "intl-messageformat": "^12.1.4",
     "lucide": "^1.28.0"
