@@ -93,8 +93,13 @@ function mountSignInGate(requestedHash) {
 
 /** The offline strip, when shown, stays above whichever screen is mounted. */
 let offlineBanner = null;
+// Always-visible source/privacy notice for this unofficial AGPL edition. It is
+// a normal flex child (not an overlay), so it never covers editor controls.
+const sourceNotice = el('footer.source-notice', {},
+  el('span', {}, '非官方台灣繁體中文版，與 Puter 無隸屬 · 本機編輯/localStorage 留在瀏覽器；登入後雲端、協作、AI、email 送往 Puter · '),
+  el('a', { href: 'https://github.com/thorughbred78ai-svg/taiwan-spreadsheet-zh-tw', target: '_blank', rel: 'noopener noreferrer' }, '原始碼（AGPL-3.0-only）'));
 function show(node) {
-  appRoot.replaceChildren(...[offlineBanner, node].filter(Boolean));
+  appRoot.replaceChildren(...[offlineBanner, node, sourceNotice].filter(Boolean));
 }
 
 function mount(kind, view) {

@@ -27,6 +27,26 @@ adjustments are maintained by HHHuang; the original software and copyright
 notices remain with their respective owners. See [LICENSE](LICENSE) and
 [NOTICE.md](NOTICE.md), including the MIT-licensed dev-helper exception.
 
+## 隱私、資料流向與 Pages 狀態 / Privacy, data flow, and Pages status
+
+- 本版**不載入任何分析（analytics）腳本**；上游原有的分析腳本已移除，
+  事件追蹤函式改為 no-op，不送出使用事件。
+- 未登入的本機編輯與草稿/偏好留在瀏覽器（localStorage）；登入後使用雲端
+  儲存、分享/協作、AI 或 email 功能時，相關資料會送往 Puter 後端處理。
+- GitHub Pages 線上試用**尚未部署**；預定網址
+  `https://thorughbred78ai-svg.github.io/taiwan-spreadsheet-zh-tw/`
+  目前不可用，不要視為已上線服務。現行取得方式為本 repo 原始碼與
+  GitHub Releases 下載包。
+- 建置後的 `dist/` 會自動附上根目錄的 `LICENSE`、`NOTICE.md` 與
+  `LICENSES/`（建置時複製，避免內容漂移），供靜態部署隨站提供授權與
+  原始碼說明；UI 底部亦有原始碼連結。
+
+This edition loads **no analytics script** (the upstream analytics script was
+removed and event hooks are no-ops). Local editing and drafts stay in the
+browser; after sign-in, cloud storage, sharing/collaboration, AI, and email
+features send the relevant data to Puter. GitHub Pages is **not deployed yet**;
+the planned URL above is not a live service.
+
 ---
 
 ## Original upstream README
@@ -1161,26 +1181,7 @@ Puter's own save dialog instead of a browser download.
 
 ## Analytics
 
-The production page loads Plausible for pageviews and four value events. Create matching
-custom event goals under the site's Plausible settings → Goals:
-
-| Event | When it fires | Properties |
-| --- | --- | --- |
-| `Spreadsheet Edited` | First successful data change in an editor session, including typing, pasting or AI-made changes | None |
-| `Spreadsheet Saved` | A cloud write completes, including autosaves and Save a copy | `method`: `manual`, `auto` or `copy` |
-| `Spreadsheet Exported` | A browser download starts or Puter's save picker completes, including selection and chart exports | `format`, `method`: `browser` or `puter` |
-| `AI Interaction` | A nonempty AI answer arrives; sidebar chats count once after the completed exchange | `feature`; sidebar replies also report whether they `changed` the workbook |
-
-AI features are `assistant`, `formula`, `translate`, `detect-language`, `ask-data`,
-`explain-formula` and `generate-formula`. Failed, cancelled, empty or truncated sidebar
-replies do not count. An unchanged save does not count. Browser exports measure the download
-being started, since the page cannot tell whether the user saved it to disk.
-
-No spreadsheet contents, filenames, paths, prompts, replies or account identifiers are
-included in custom event properties. Analytics failures never block app actions.
-The development mock and phone harness omit the tracking script. Tests use a stubbed
-`plausible` function rather than sending events to the live site.
-
+Removed in this unofficial zh-TW edition: no analytics script is loaded and event hooks are no-ops (see the privacy section near the top of this README). The upstream analytics description that previously appeared here no longer applies.
 ## Development
 
 ```bash

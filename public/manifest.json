@@ -1,8 +1,8 @@
 {
-  "name": "Spreadsheet",
-  "short_name": "Spreadsheet",
-  "description": "A fast, private spreadsheet. Formulas, formatting, and real .xlsx files saved to your own Puter cloud.",
-  "id": "puter-spreadsheet",
+  "name": "台灣繁體中文試算表（非官方版）",
+  "short_name": "繁中試算表",
+  "description": "非官方台灣繁體中文版試算表（AGPL-3.0-only），與 Puter Technologies Inc. 無隸屬關係。Unofficial Traditional Chinese (Taiwan) spreadsheet edition; not affiliated with or endorsed by Puter Technologies Inc.",
+  "id": "./",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

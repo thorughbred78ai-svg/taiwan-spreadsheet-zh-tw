@@ -7,7 +7,7 @@ import { memoryStorage } from './helpers/memory-storage.js';
 let view, doc;
 beforeEach(() => {
   vi.useFakeTimers();
-  vi.stubGlobal('plausible', vi.fn());
+  vi.stubGlobal('analyticsSink', vi.fn());
   vi.stubGlobal('localStorage', memoryStorage());
   vi.stubGlobal('matchMedia', () => ({ matches: true, addEventListener() {}, removeEventListener() {} }));
   vi.stubGlobal('requestAnimationFrame', fn => setTimeout(fn, 0));
@@ -34,21 +34,21 @@ async function mount() {
   return { wb: doc.wb, id: doc.wb.activeSheetId, viewport: view.el.querySelector('.grid-viewport') };
 }
 
-it('counts first data edits once per editor session, excluding opening and layout changes', async () => {
+it('sends no analytics events for data edits or layout changes', async () => {
   const { wb, id } = await mount();
   wb.setColWidth(id, 0, 150);
-  expect(plausible).not.toHaveBeenCalled();
+  expect(analyticsSink).not.toHaveBeenCalled();
   wb.setInput(id, 0, 0, 'Private edit');
   wb.setInput(id, 1, 0, 'Another private edit');
-  expect(plausible.mock.calls).toEqual([['Spreadsheet Edited']]);
+  expect(analyticsSink).not.toHaveBeenCalled();
 });
 
-it('does not count typing that is cancelled or committing an unchanged value', async () => {
+it('sends no analytics events for cancelled, unchanged or committed typing', async () => {
   const { viewport } = await mount();
   const key = name => document.activeElement.dispatchEvent(new KeyboardEvent('keydown', { key: name, bubbles: true, cancelable: true }));
   viewport.focus(); key('x'); key('Escape');
   viewport.focus(); key('F2'); key('Enter');
-  expect(plausible).not.toHaveBeenCalled();
+  expect(analyticsSink).not.toHaveBeenCalled();
   viewport.focus(); key('x'); key('Enter');
-  expect(plausible.mock.calls).toEqual([['Spreadsheet Edited']]);
+  expect(analyticsSink).not.toHaveBeenCalled();
 });

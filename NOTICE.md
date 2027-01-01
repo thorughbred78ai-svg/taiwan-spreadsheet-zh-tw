@@ -56,3 +56,15 @@ License; its license text is preserved in
 `dev/puter-localhost.mjs`：它是為使獨立 repo 能建置與執行，而自上游 repo
 根目錄複製的小型 Vite 開發伺服器輔助程式，仍採 MIT License，授權全文保留於
 `LICENSES/MIT-Puter-Technologies-Inc.txt`。
+
+## 隱私與部署狀態 / Privacy and deployment status
+
+本版不載入分析腳本；未登入的本機編輯與草稿留在瀏覽器，登入後雲端、
+協作、AI 與 email 功能會將相關資料送往 Puter。GitHub Pages 尚未部署，
+預定網址 `https://thorughbred78ai-svg.github.io/taiwan-spreadsheet-zh-tw/` 目前不是已上線服務。建置時會把根目錄 `LICENSE`、
+本檔與 `LICENSES/` 複製進 `dist/` 隨站提供；原始碼見 https://github.com/thorughbred78ai-svg/taiwan-spreadsheet-zh-tw。
+
+No analytics script is loaded. Local editing stays in the browser; signed-in
+cloud, collaboration, AI, and email features send data to Puter. GitHub Pages
+is not deployed yet. Builds copy `LICENSE`, this notice, and `LICENSES/` into
+`dist/` from the repository root.
