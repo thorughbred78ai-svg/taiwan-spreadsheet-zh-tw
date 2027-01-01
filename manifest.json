@@ -1,0 +1,35 @@
+{
+  "name": "台灣繁體中文試算表（非官方版）",
+  "short_name": "繁中試算表",
+  "description": "非官方台灣繁體中文版試算表（AGPL-3.0-only），與 Puter Technologies Inc. 無隸屬關係。Unofficial Traditional Chinese (Taiwan) spreadsheet edition; not affiliated with or endorsed by Puter Technologies Inc.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f9f9f7",
+  "theme_color": "#356d49",
+  "categories": [
+    "productivity",
+    "business"
+  ],
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
